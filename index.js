@@ -3,10 +3,13 @@ function pago(enc1, enc2, enc3, enc4, enc5){
     let mensaje = `El pago de la gente que ingreso a la web es de: ${pago}`;
 }
 
+console.log()
+
 
 let enc1 = parseInt(prompt("ingrese su edad"));
 if (enc1 > 17){
     alert("eres mayor de edad, continua con la encuenta")
+    console.log("gracias por su edad", enc1)
 }else{
     alert("eres menor de edad, recomendamos que llame a un adulto para seguir")
 }
@@ -14,13 +17,16 @@ if (enc1 > 17){
 let enc2 = parseInt(prompt("ingrese su DNI"));
 if (enc2 > 0){
     alert("gracias, seguiremos con la encuesta")
+    console.log("gracias por su DNI", enc2)
 }else{
     alert("si no sabes tu DNI, recomendamos tener su domento a mano para seguir")
 }
 
+
 let enc3 = parseInt(prompt("ingrese su direccion"));
 if (enc3 > 0){
     alert("gracias, seguiremos con la encuesta")
+    console.log("gracias por su direccion", enc3)
 }else{
     alert("gracias, seguiremos con la encuesta")
 }
@@ -28,6 +34,7 @@ if (enc3 > 0){
 let enc4 = parseInt(prompt("ingrese su numero de tarjeta"));
 if (enc4 > 0){
     alert("gracias, seguiremos con la encuesta")
+    console.log("gracias por su trajeta", enc4)
 }else{
     alert("si no sabes los datos de tu tarjeta, recomendamos tener su tarjeta a mano para seguir")
 }
@@ -35,6 +42,7 @@ if (enc4 > 0){
 let enc5 = parseInt(prompt("ingrese su CUIL/CUIT"));
 if (enc5 > 0){
     alert("gracias, seguiremos con la encuesta")
+    console.log("gracias por su CUIL/CUIT", enc5)
 }else{
     alert("si no sabes tu CUIL/CUIT, recomendamos tener su domento a mano para seguir")
 }
